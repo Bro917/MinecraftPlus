@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="minecraftplus"
+version="1.0.0"
+displayName="Minecraft+"
+authors="Bro"
+description='''
+Minecraft+ — a huge expansion with 100 robots,
+new structures, blocks, items and creatures.
+'''
+
+[[dependencies.minecraftplus]]
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.minecraftplus]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
