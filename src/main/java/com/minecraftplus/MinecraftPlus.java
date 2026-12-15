@@ -11,6 +11,7 @@ public class MinecraftPlus {
         ModEntities.ENTITY_TYPES.register(bus);
         ModItems.ITEMS.register(bus);
         ModCreativeTabs.TABS.register(bus);
+        ModBlocks.BLOCKS.register(bus);
 
         System.out.println("Minecraft+ successfully loaded!");
     }
