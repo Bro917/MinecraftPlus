@@ -1,3 +1,4 @@
+
 package com.minecraftplus;
 
 import net.minecraft.world.item.Item;
@@ -22,9 +23,11 @@ public class ModItems {
 
     public static final RegistryObject<Item> WITHER_SPAWN_EGG =
             ITEMS.register("wither_spawn_egg",
-                    () -> new SpawnEggItem(new Item.Properties()));
+                    () -> new SpawnEggItem(
+                            new Item.Properties().spawnEgg(EntityType.WITHER)));
 
     public static final RegistryObject<Item> ENDER_DRAGON_SPAWN_EGG =
             ITEMS.register("ender_dragon_spawn_egg",
-                    () -> new SpawnEggItem(new Item.Properties()));
+                    () -> new SpawnEggItem(
+                            new Item.Properties().spawnEgg(EntityType.ENDER_DRAGON)));
 }
