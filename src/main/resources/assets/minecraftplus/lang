@@ -1,0 +1,9 @@
+{
+  "item.minecraftplus.robot_core": "Robot Core",
+  "item.minecraftplus.robot_scrap": "Robot Scrap",
+  "item.minecraftplus.wither_spawn_egg": "Wither Spawn Egg",
+  "item.minecraftplus.ender_dragon_spawn_egg": "Ender Dragon Spawn Egg",
+  "block.minecraftplus.robot_metal_block": "Robot Metal Block",
+  "block.minecraftplus.robot_core_block": "Robot Core Block",
+  "entity.minecraftplus.battle_robot": "Battle Robot"
+}
