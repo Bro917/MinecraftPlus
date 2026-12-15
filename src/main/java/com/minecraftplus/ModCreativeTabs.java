@@ -17,8 +17,13 @@ public class ModCreativeTabs {
                     .title(Component.literal("Minecraft+"))
                     .icon(() -> new ItemStack(ModItems.ROBOT_CORE.get()))
                     .displayItems((parameters, output) -> {
+
                         output.accept(ModItems.ROBOT_CORE.get());
                         output.accept(ModItems.ROBOT_SCRAP.get());
+
+                        output.accept(ModBlocks.ROBOT_METAL_BLOCK.get());
+                        output.accept(ModBlocks.ROBOT_CORE_BLOCK.get());
+
                     })
                     .build());
 }
