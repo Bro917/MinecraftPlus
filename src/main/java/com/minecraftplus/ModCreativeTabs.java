@@ -21,6 +21,9 @@ public class ModCreativeTabs {
                         output.accept(ModItems.ROBOT_CORE.get());
                         output.accept(ModItems.ROBOT_SCRAP.get());
 
+                        output.accept(ModItems.WITHER_SPAWN_EGG.get());
+                        output.accept(ModItems.ENDER_DRAGON_SPAWN_EGG.get());
+
                         output.accept(ModBlocks.ROBOT_METAL_BLOCK.get());
                         output.accept(ModBlocks.ROBOT_CORE_BLOCK.get());
 
