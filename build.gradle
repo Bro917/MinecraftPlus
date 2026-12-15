@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[7.0.29,8.0)'
+}
+
+group = 'com.minecraftplus'
+version = '1.0.0'
+
+base {
+    archivesName = 'MinecraftPlus'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.21.11'
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.21.11-61.2.5'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
