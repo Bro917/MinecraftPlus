@@ -6,6 +6,10 @@ import net.minecraftforge.fml.common.Mod;
 public class MinecraftPlus {
 
     public MinecraftPlus() {
-        System.out.println("Minecraft+ успешно загружен!");
+        ModEntities.ENTITY_TYPES.register(
+                net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext.get().getModEventBus()
+        );
+
+        System.out.println("Minecraft+ successfully loaded!");
     }
 }
